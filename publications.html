@@ -12,7 +12,7 @@ lead: "Peer-reviewed articles and preprints. My name is highlighted; DOIs link t
 <div class="stats">
   <div><strong>{{ articles.size }}</strong><span>peer-reviewed articles</span></div>
   <div><strong>{{ firsts }}</strong><span>as first author</span></div>
-  <div><strong>{{ preprints.size }}</strong><span>preprint{% if preprints.size != 1 %}s{% endif %}</span></div>
+  {% if preprints.size > 0 %}<div><strong>{{ preprints.size }}</strong><span>preprint{% if preprints.size != 1 %}s{% endif %}</span></div>{% endif %}
   <div class="stats-links">
     <a class="btn-sm" href="https://scholar.google.com/citations?user=XXohaKkAAAAJ"><i class="ai ai-google-scholar"></i> Scholar</a>
     <a class="btn-sm" href="https://orcid.org/0000-0001-9208-4253"><i class="ai ai-orcid"></i> ORCID</a>

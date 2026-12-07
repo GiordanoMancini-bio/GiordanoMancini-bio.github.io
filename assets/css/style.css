@@ -139,7 +139,7 @@ h2.year { font-size: 1.3rem; margin: 2.2rem 0 .5rem; padding-bottom: .3rem; bord
 /* research projects */
 .project { display: grid; grid-template-columns: 200px 1fr; gap: 2.5rem; align-items: start; padding: 2.5rem 0; border-bottom: 1px solid var(--line); }
 .project:first-child { padding-top: 0; }
-.project > img { background: #fff; padding: 1.25rem; border-radius: var(--radius); box-shadow: var(--shadow); }
+.project > img { width: 100%; object-fit: contain; background: #fff; padding: 1.25rem; border-radius: var(--radius); box-shadow: var(--shadow); }
 .project-icon { display: grid; place-items: center; aspect-ratio: 1; background: var(--blue-soft); border-radius: var(--radius); font-size: 3.5rem; color: var(--blue); }
 .project p { margin: 0 0 .9rem; }
 

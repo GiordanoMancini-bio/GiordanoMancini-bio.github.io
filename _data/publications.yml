@@ -8,12 +8,13 @@
 #    links:    any extra buttons (label + url), e.g. data, code, pdf
 # ------------------------------------------------------------
 
-- type: preprint
-  year: 2025
+- type: article
+  year: 2026
   authors: "Mancini, G., Cimatti, M., Tzivanopoulos, M., Thuiller, W., & Di Marco, M."
-  title: "Opportunities and challenges for applying Key Biodiversity Areas Criterion E at large spatial scales"
-  journal: "bioRxiv"
-  doi: "10.1101/2025.10.16.682361"
+  title: "Opportunities and challenges for applying Key Biodiversity Area Criterion E at large spatial scales"
+  journal: "Conservation Biology"
+  details: "e70429"
+  doi: "10.1111/cobi.70429"
   featured: true
   tags: [KBA, spatial prioritization]
 
